@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Workout Tracker</string>
+    <string name="gym_watch_label">Workout Tracker gym auto-start</string>
+    <string name="gym_watch_desc">Notices when you open your gym app (like VivaGym) and offers to start or finish your workout. It only sees which app is open, never what is on screen.</string>
+</resources>
